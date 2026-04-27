@@ -1,0 +1,21 @@
+{
+  "name": "checkpoint-decision-making-and-recursive-algorithms",
+  "version": "1.0.0",
+  "description": "A simple implementation of decision-making constructs and recursive algorithms in JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/usage.js"
+  },
+  "keywords": [
+    "decision making",
+    "recursive algorithms",
+    "programming"
+  ],
+  "author": "dennis mbithi",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
